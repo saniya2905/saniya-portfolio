@@ -1,0 +1,6 @@
+resume.pdf
+.env
+.env*
+.git
+.gitignore
+.env.example

@@ -1,0 +1,15 @@
+# Environment secrets
+.env
+.env*
+!.env.example
+
+# Personal resume (contains phone number — keep private)
+resume.pdf
+
+# Platform / dependencies
+.vercel
+node_modules/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db

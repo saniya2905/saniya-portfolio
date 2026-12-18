@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saniya Jadhav | BE CSE (AI &amp; ML) Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Saniya Anil Jadhav — Final-year BE Computer Science Engineering (AI & ML) student building Python, Flask/FastAPI, MySQL, and AI/ML applications."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--violet" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--pink" aria-hidden="true"></div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="brand" aria-label="Saniya Jadhav Home">
+        <span class="brand__mark">SJ</span>
+        <span class="brand__text">
+          <span class="brand__name">Saniya Jadhav</span>
+          <span class="brand__sub">BE CSE • AI &amp; ML</span>
+        </span>
+      </a>
+
+      <nav class="nav-pill" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle light and dark theme"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn--primary btn--sm">
+          Get in Touch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 18l6-6-6-6"></path>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav glass-card" id="mobile-nav" hidden>
+      <a href="#about" class="mobile-nav__link">About</a>
+      <a href="#skills" class="mobile-nav__link">Skills</a>
+      <a href="#projects" class="mobile-nav__link">Projects</a>
+      <a href="#experience" class="mobile-nav__link">Experience</a>
+      <a href="#education" class="mobile-nav__link">Education</a>
+      <a href="#contact" class="mobile-nav__link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Final-Year BE CSE (AI &amp; ML) Student
+          </div>
+
+          <h1 class="hero__title">
+            Hi, I'm <span class="gradient-text">Saniya Jadhav</span>.
+          </h1>
+
+          <p class="hero__typing-line" aria-live="polite">
+            I am a <span class="typing-wrap"><span id="typing-text"></span><span class="typing-cursor" aria-hidden="true">|</span></span>
+          </p>
+
+          <p class="hero__summary">
+            Final-year Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning,
+            with a foundation in C, Java, Python, OOP, Data Structures &amp; Algorithms, and SQL. Experienced in building
+            software applications, integrating REST APIs, and connecting MySQL databases through academic projects and internship work.
+          </p>
+
+          <div class="hero__cta-row">
+            <a href="#projects" class="btn btn--primary">
+              View My Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M19 12l-7 7-7-7"></path>
+              </svg>
+            </a>
+
+            <a
+              href="https://github.com/saniya2905"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--glass"
+            >
+              GitHub Profile
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero__connect">
+            <span class="hero__connect-label">Connect:</span>
+            <a
+              href="https://linkedin.com/in/saniya-jadhav-53593b32b"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="connect-link"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              LinkedIn
+            </a>
+            <span class="connect-sep" aria-hidden="true">&bull;</span>
+            <a href="mailto:jadhavsaniya2905@gmail.com" class="connect-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              jadhavsaniya2905@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Card -->
+        <aside class="hero__card glass-card reveal" aria-label="Profile overview">
+          <div class="profile-ring-wrap">
+            <div class="profile-ring">
+              <img
+                src="profile.jpg"
+                alt="Portrait of Saniya Anil Jadhav"
+                class="profile-ring__img"
+                width="220"
+                height="220"
+              />
+            </div>
+          </div>
+
+          <div class="profile-card__identity">
+            <h2 class="profile-card__name">
+              Saniya Anil Jadhav
+              <span class="online-dot" title="BE CSE (AI & ML)" aria-hidden="true"></span>
+            </h2>
+            <p class="profile-card__meta">BE CSE (AI &amp; ML) &bull; FAMT, Ratnagiri</p>
+          </div>
+
+          <div class="profile-card__stats">
+            <div class="stat-cell">
+              <span class="stat-cell__value">3</span>
+              <span class="stat-cell__label">Core Projects</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-cell__value">82.34%</span>
+              <span class="stat-cell__label">Diploma (MSBTE)</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-cell__value">AI &amp; ML</span>
+              <span class="stat-cell__label">Python &amp; APIs</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Engineering software with <span class="gradient-text">AI, APIs &amp; clean logic</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-main reveal">
+            <h3 class="card-heading">Professional Summary</h3>
+            <p>
+              I am a final-year Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at Finolex Academy of Management &amp; Technology, Ratnagiri (University of Mumbai).
+            </p>
+            <p>
+              I have a strong foundation in C, Java, Python, Object-Oriented Programming, Data Structures &amp; Algorithms, and SQL, alongside hands-on experience in developing software applications, integrating REST APIs, connecting MySQL databases, and building web-based solutions.
+            </p>
+            <p>
+              Through academic projects and my internship work, I have gained practical experience in application debugging and database integration. I am interested in software product development, writing efficient code, and learning new technologies.
+            </p>
+          </article>
+
+          <div class="about-pillars">
+            <article class="glass-card pillar-card reveal">
+              <div class="pillar-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path>
+                  <path d="M6 10v2a6 6 0 0 0 12 0v-2"></path>
+                  <path d="M12 18v4M8 22h8"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>AI &amp; Machine Learning</h3>
+                <p>Data preprocessing, feature engineering, exploratory analysis, classification models, and OpenCV/OCR workflows.</p>
+              </div>
+            </article>
+
+            <article class="glass-card pillar-card reveal">
+              <div class="pillar-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="7" rx="2"></rect>
+                  <rect x="2" y="14" width="20" height="7" rx="2"></rect>
+                  <path d="M6 6.5h.01M6 17.5h.01"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Backend &amp; Databases</h3>
+                <p>Designing REST APIs with Python, Flask, and FastAPI integrated with MySQL queries, joins, and backend debugging.</p>
+              </div>
+            </article>
+
+            <article class="glass-card pillar-card reveal">
+              <div class="pillar-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Core CS &amp; Web Foundations</h3>
+                <p>Solid grounding in OOP, Data Structures &amp; Algorithms, DBMS, Operating Systems, Computer Networks, and responsive web UI.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 class="section-title">Languages, frameworks &amp; <span class="gradient-text">CS fundamentals</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="glass-card skill-card reveal">
+            <h3 class="skill-card__title">Programming Languages</h3>
+            <div class="tag-list">
+              <span class="tag">C</span>
+              <span class="tag">Java</span>
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <h3 class="skill-card__title">Backend Development</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Flask</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">REST API Integration</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <h3 class="skill-card__title">Database Management</h3>
+            <div class="tag-list">
+              <span class="tag">MySQL</span>
+              <span class="tag">SQL Queries</span>
+              <span class="tag">Joins</span>
+              <span class="tag">Database Integration</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <h3 class="skill-card__title">Web Technologies</h3>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">PHP (Basic)</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <h3 class="skill-card__title">Object-Oriented Programming</h3>
+            <div class="tag-list">
+              <span class="tag">Classes</span>
+              <span class="tag">Objects</span>
+              <span class="tag">Encapsulation</span>
+              <span class="tag">Inheritance</span>
+              <span class="tag">Polymorphism</span>
+              <span class="tag">Abstraction</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <h3 class="skill-card__title">Data Structures &amp; Algorithms</h3>
+            <div class="tag-list">
+              <span class="tag">Arrays</span>
+              <span class="tag">Strings</span>
+              <span class="tag">Matrices</span>
+              <span class="tag">Searching</span>
+              <span class="tag">Sorting</span>
+              <span class="tag">Algorithmic Problem Solving</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <h3 class="skill-card__title">Software Development</h3>
+            <div class="tag-list">
+              <span class="tag">Application Development</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Software Engineering Fundamentals</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <h3 class="skill-card__title">Version Control &amp; Tools</h3>
+            <div class="tag-list">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Android Studio</span>
+              <span class="tag">Jupyter Notebook</span>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal">
+            <h3 class="skill-card__title">Core Computer Science</h3>
+            <div class="tag-list">
+              <span class="tag">DBMS</span>
+              <span class="tag">Operating Systems</span>
+              <span class="tag">Computer Networks</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Projects</span>
+          <h2 class="section-title">Featured <span class="gradient-text">academic &amp; AI projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="glass-card project-card reveal">
+            <div class="project-card__top">
+              <span class="project-index">01</span>
+              <span class="badge badge--ongoing">Ongoing</span>
+            </div>
+            <h3 class="project-card__title">Dhanova AI &ndash; Family Financial Management System</h3>
+            <ul class="project-card__list">
+              <li>Developing a family finance management application to manage income, expenses, savings, budgets, and financial records.</li>
+              <li>Designing backend REST APIs to integrate frontend interfaces with application services and MySQL database.</li>
+              <li>Implementing OCR-based receipt scanning using Tesseract OCR and OpenCV to extract transaction details and reduce manual data entry.</li>
+              <li>Developing dashboard functionalities for financial summaries, expense analysis, and savings tracking.</li>
+              <li>Integrating application components and debugging backend and database connectivity issues.</li>
+            </ul>
+            <div class="tag-list project-card__tags">
+              <span class="tag tag--accent">Python</span>
+              <span class="tag tag--accent">Flask</span>
+              <span class="tag tag--accent">MySQL</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">Tesseract OCR</span>
+              <span class="tag">REST APIs</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal">
+            <div class="project-card__top">
+              <span class="project-index">02</span>
+              <span class="badge">Machine Learning</span>
+            </div>
+            <h3 class="project-card__title">Bank Customer Churn Prediction</h3>
+            <ul class="project-card__list">
+              <li>Developed a machine learning application to predict customer churn using behavioral and financial datasets.</li>
+              <li>Performed data preprocessing, feature engineering, and exploratory data analysis.</li>
+              <li>Applied and compared classification algorithms to identify customers likely to leave the bank.</li>
+            </ul>
+            <div class="tag-list project-card__tags">
+              <span class="tag tag--accent">Python</span>
+              <span class="tag tag--accent">Scikit-learn</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Flask</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal">
+            <div class="project-card__top">
+              <span class="project-index">03</span>
+              <span class="badge">Computer Vision</span>
+            </div>
+            <h3 class="project-card__title">Facial Recognition Attendance System</h3>
+            <ul class="project-card__list">
+              <li>Developed a desktop application for automated attendance management using face recognition.</li>
+              <li>Implemented real-time multiple-face detection and recognition using OpenCV.</li>
+              <li>Created application functionalities for user registration, face recognition, and attendance recording.</li>
+            </ul>
+            <div class="tag-list project-card__tags">
+              <span class="tag tag--accent">Python</span>
+              <span class="tag tag--accent">OpenCV</span>
+              <span class="tag">Tkinter</span>
+              <span class="tag">LBPH Face Recognizer</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Experience</span>
+          <h2 class="section-title">Internship <span class="gradient-text">experience</span></h2>
+        </div>
+
+        <article class="glass-card experience-card reveal">
+          <div class="experience-card__header">
+            <div>
+              <span class="badge badge--ongoing">6-Week Internship</span>
+              <h3 class="experience-card__role">Full Stack Developer Intern</h3>
+              <p class="experience-card__company">Emirates Solution</p>
+            </div>
+            <span class="experience-card__period">Jun 2023 &ndash; Jul 2023</span>
+          </div>
+
+          <ul class="experience-card__list">
+            <li>Completed a six-week internship developing responsive web pages using HTML, CSS, JavaScript, PHP, and MySQL.</li>
+            <li>Integrated frontend interfaces with backend logic and MySQL databases for data storage and retrieval.</li>
+          </ul>
+
+          <div class="tag-list">
+            <span class="tag tag--accent">HTML</span>
+            <span class="tag tag--accent">CSS</span>
+            <span class="tag tag--accent">JavaScript</span>
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">Academic <span class="gradient-text">background</span></h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="glass-card edu-card reveal">
+            <div class="edu-card__top">
+              <span class="edu-card__year">2024 &ndash; 2027</span>
+              <span class="badge badge--ongoing">Final Year</span>
+            </div>
+            <h3 class="edu-card__degree">Bachelor of Engineering &ndash; Computer Science Engineering (AI &amp; ML)</h3>
+            <p class="edu-card__school">Finolex Academy of Management &amp; Technology, Ratnagiri</p>
+            <p class="edu-card__board">University of Mumbai</p>
+          </article>
+
+          <article class="glass-card edu-card reveal">
+            <div class="edu-card__top">
+              <span class="edu-card__year">2024</span>
+              <span class="edu-card__score">82.34%</span>
+            </div>
+            <h3 class="edu-card__degree">Diploma in Computer Engineering</h3>
+            <p class="edu-card__school">Maharashtra State Board of Technical Education</p>
+            <p class="edu-card__board">Percentage: 82.34%</p>
+          </article>
+
+          <article class="glass-card edu-card reveal">
+            <div class="edu-card__top">
+              <span class="edu-card__year">2021</span>
+              <span class="edu-card__score">78.60%</span>
+            </div>
+            <h3 class="edu-card__degree">Secondary School Certificate (SSC)</h3>
+            <p class="edu-card__school">Maharashtra State Board</p>
+            <p class="edu-card__board">Percentage: 78.60%</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="glass-card contact-card reveal">
+          <div class="contact-card__intro">
+            <span class="section-eyebrow">Contact</span>
+            <h2 class="section-title">Let's <span class="gradient-text">connect</span></h2>
+            <p>
+              Feel free to reach out via email or connect on LinkedIn and GitHub regarding software development, AI &amp; ML projects, or collaboration opportunities.
+            </p>
+          </div>
+
+          <div class="contact-card__links">
+            <div class="contact-item">
+              <div class="contact-item__info">
+                <span class="contact-item__label">Email</span>
+                <a href="mailto:jadhavsaniya2905@gmail.com" class="contact-item__value">jadhavsaniya2905@gmail.com</a>
+              </div>
+              <button
+                type="button"
+                class="btn btn--glass btn--sm"
+                id="copy-email-btn"
+                data-email="jadhavsaniya2905@gmail.com"
+              >
+                Copy Email
+              </button>
+            </div>
+
+            <a
+              href="https://linkedin.com/in/saniya-jadhav-53593b32b"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item contact-item--link"
+            >
+              <div class="contact-item__info">
+                <span class="contact-item__label">LinkedIn</span>
+                <span class="contact-item__value">linkedin.com/in/saniya-jadhav-53593b32b</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+
+            <a
+              href="https://github.com/saniya2905"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-item contact-item--link"
+            >
+              <div class="contact-item__info">
+                <span class="contact-item__label">GitHub</span>
+                <span class="contact-item__value">github.com/saniya2905</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; <span id="footer-year"></span> Saniya Anil Jadhav. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer__links">
+        <a href="https://github.com/saniya2905" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/saniya-jadhav-53593b32b" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:jadhavsaniya2905@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating "Ask about Saniya" Chatbot -->
+  <div class="chatbot" id="chatbot">
+    <button
+      type="button"
+      class="chatbot__trigger"
+      id="chatbot-toggle"
+      aria-expanded="false"
+      aria-controls="chatbot-panel"
+    >
+      <span class="chatbot__trigger-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+      </span>
+      <span>Ask about Saniya</span>
+    </button>
+
+    <section
+      class="chatbot__panel glass-card"
+      id="chatbot-panel"
+      role="dialog"
+      aria-label="Ask about Saniya AI assistant"
+      hidden
+    >
+      <header class="chatbot__header">
+        <div class="chatbot__title-wrap">
+          <span class="chatbot__avatar" aria-hidden="true">SJ</span>
+          <div>
+            <h2 class="chatbot__title">Ask about Saniya</h2>
+            <p class="chatbot__subtitle">Portfolio AI Assistant</p>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="chatbot__close"
+          id="chatbot-close"
+          aria-label="Close chat"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </header>
+
+      <div class="chatbot__messages" id="chatbot-messages" aria-live="polite">
+        <div class="chat-msg chat-msg--bot">Hi! Ask me about Saniya's projects, technical skills, internship at Emirates Solution, or education.</div>
+      </div>
+
+      <div class="chatbot__suggestions" id="chatbot-suggestions">
+        <button type="button" class="chat-chip" data-prompt="What projects has Saniya built?">Projects</button>
+        <button type="button" class="chat-chip" data-prompt="What are Saniya's technical skills?">Skills</button>
+        <button type="button" class="chat-chip" data-prompt="Tell me about her internship and education.">Internship &amp; Education</button>
+      </div>
+
+      <form class="chatbot__form" id="chatbot-form" novalidate>
+        <div class="chatbot__input-wrap">
+          <textarea
+            id="chatbot-input"
+            class="chatbot__input"
+            rows="1"
+            maxlength="500"
+            placeholder="Ask a question about Saniya..."
+            aria-label="Ask a question about Saniya"
+          ></textarea>
+          <button
+            type="submit"
+            class="chatbot__send"
+            id="chatbot-send"
+            aria-label="Send message"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m22 2-7 20-4-9-9-4Z"></path>
+              <path d="M22 2 11 13"></path>
+            </svg>
+          </button>
+        </div>
+        <div class="chatbot__meta">
+          <span class="chatbot__hint">Press Enter to send</span>
+          <span class="chatbot__counter" id="chatbot-counter">0 / 500</span>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
